@@ -1,1 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA - Техника для твоего ритма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">NOVA.</div>
+        <nav class="nav">
+            <a href="#" class="nav-link">Главная</a>
+            <a href="#" class="nav-link">Каталог</a>
+            <a href="#" class="nav-link">Контакты</a>
+        </nav>
+        <div class="cart">Корзина (0)</div>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Техника для твоего ритма</h1>
+            <p class="hero-subtitle">Новые устройства. Больше возможностей.</p>
+        </div>
+        <button class="btn-catalog">В каталог</button>
+    </section>
+    <section class="catalog">
+        <h2 class="catalog-title">Популярные товары</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <svg viewBox="0 0 100 100" class="product-icon">
+                        <rect x="20" y="40" width="15" height="30" rx="3" fill="#2d4a6f"/>
+                        <rect x="65" y="40" width="15" height="30" rx="3" fill="#2d4a6f"/>
+                        <path d="M 27 40 Q 27 15 50 15 Q 73 15 73 40" stroke="#2d4a6f" stroke-width="4" fill="none"/>
+                    </svg>
+                </div>
+                <h3 class="product-name">Наушники</h3>
+                <div class="product-bottom">
+                    <span class="product-price">4 990 ₽</span>
+                    <button class="btn-cart">В корзину</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <svg viewBox="0 0 100 100" class="product-icon">
+                        <rect x="10" y="30" width="80" height="40" rx="3" fill="#2d4a6f"/>
+                        <rect x="15" y="35" width="8" height="8" fill="#fff"/>
+                        <rect x="26" y="35" width="8" height="8" fill="#fff"/>
+                        <rect x="37" y="35" width="8" height="8" fill="#fff"/>
+                        <rect x="48" y="35" width="8" height="8" fill="#fff"/>
+                        <rect x="59" y="35" width="8" height="8" fill="#fff"/>
+                        <rect x="70" y="35" width="8" height="8" fill="#fff"/>
+                        <rect x="15" y="46" width="8" height="8" fill="#fff"/>
+                        <rect x="26" y="46" width="8" height="8" fill="#fff"/>
+                        <rect x="37" y="46" width="8" height="8" fill="#fff"/>
+                        <rect x="48" y="46" width="8" height="8" fill="#fff"/>
+                        <rect x="59" y="46" width="8" height="8" fill="#fff"/>
+                        <rect x="70" y="46" width="8" height="8" fill="#fff"/>
+                    </svg>
+                </div>
+                <h3 class="product-name">Клавиатура</h3>
+                <div class="product-bottom">
+                    <span class="product-price">6 490 ₽</span>
+                    <button class="btn-cart">В корзину</button>
+                </div>
+            </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 100 100" class="product-icon">
+                            <rect x="35" y="25" width="30" height="50" rx="12" fill="#2d4a6f"/>
+                            <rect x="47" y="32" width="6" height="12" rx="3" fill="#fff"/>
+                        </svg>
+                </div>
+                <h3 class="product-name">Мышь</h3>
+                <div class="product-bottom">
+                    <span class="product-price">2 990 ₽</span>
+                    <button class="btn-cart">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <footer class="footer">
+        <div class="footer-content">
+            <span>© 2026 NOVA</span>
+            <span>Контакты • Поддержка</span>
+        </div>
+    </footer>
+
+</body>
+</html>
